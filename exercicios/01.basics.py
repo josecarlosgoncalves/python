@@ -1,0 +1,7 @@
+print( "Hello, World!"  )
+print( ""  )
+print( "-- basics in Python --"  )
+print( ""  )
+print( "01 - Print"  )
+print( ""  )
+print( "# -coments in one line"  )
